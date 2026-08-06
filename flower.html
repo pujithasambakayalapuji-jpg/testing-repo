@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Card Layout</title>
+  <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+  body{
+    margin:0;
+    padding:0;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqO16MYjDUeOfiPAA_rxSDNMQ46o4oq57qJe3LHaHVlbqrc-f3ezz4ucc&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;  
+    align-items:flex-start;  
+
+ .container{
+    width:100%;
+    max-width:600px;
+    margin-top:45px;
+}
+}
+
+   h1{
+        text-align:center;
+        align-items:center;
+        color:white;
+        margin-bottom:25px;
+        font-size:40px;
+    }
+
+    .card-container{
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:25px;
+    }
+ 
+.card{
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:12px;
+}
+
+.card-content h2{
+    font-size:18px;
+}
+
+.card-content p{
+    font-size:8px;
+}
+/* Responsive */
+
+@media(max-width:1000px){
+    .card-container{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:700px){
+    .card-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>FLOWER WORLD</h1>
+
+<div class="card-container">
+
+    <div class="card">
+        <img src="rose.jpeg" alt="Product 1">
+        <div class="card-content">
+            <h2>ROSE</h2>
+            <p>
+                The rose is a symbol of love, beauty, and elegance.
+                Its colorful petals and sweet fragrance make it a favorite flower.
+            </p>
+           <center><h4 class="price">₹80 </h4></center>
+           <center> <button>Buy Now</button></center>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="lilly.webp" alt="Product 2">
+        <div class="card-content">
+            <h2>LILLY</h2>
+            <p>
+                Lilies are graceful flowers known for their large, elegant blooms.
+                They symbolize purity, peace, and new beginnings.
+            </p>
+            <center> <h4 class="price">₹100</h4></center>
+            <center><button>Buy Now</button></center>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="jasmine.jpeg" alt="Product 3">
+        <div class="card-content">
+            <h2>JASMINE</h2>
+            <p>
+                Jasmine is a fragrant flower admired for its delicate white blossoms.
+                Its sweet aroma is widely used in perfumes and decorations.
+            </p>   
+            <center><h4 class="price">₹90</h4></center>
+            <center><button>Buy Now</button></center>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="hibiscus.jpeg" alt="Product 4">
+        <div class="card-content">
+            <h2>HIBISCUS</h2>
+            <p>
+                Hibiscus is a vibrant tropical flower with large colorful petals.
+                It is often used in gardens, herbal teas, and traditional medicine.
+            </p>
+            <center><h4 class="price">₹70</h4></center>
+            <center><button>Buy Now</button></center>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="tulip.jpeg" alt="Product 5">
+        <div class="card-content">
+            <h2>TULIP</h2>
+            <p>
+               Tulips are elegant spring flowers available in many vibrant colors.
+               They represent love, happiness, and fresh beginnings.
+            </p>
+           <center><h4 class="price">₹120</h4></center>
+           <center> <button>Buy Now</button></center>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="sunflower.jpeg" alt="Product 6">
+        <div class="card-content">
+            <h2>SUNFLOWER</h2>
+            <p>
+                Sunflowers are bright yellow flowers that turn toward the sun.
+                They symbolize happiness, positivity, and loyalty.
+            </p>
+           <center><h4 class="price">₹60</h4></center>
+            <center><button>Buy Now</button></center>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
